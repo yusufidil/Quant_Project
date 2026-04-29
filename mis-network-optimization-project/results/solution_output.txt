@@ -1,0 +1,61 @@
+Stock Market Network Optimization Analysis
+========================================
+
+--- YEAR 2022 ---
+Minimum Spanning Tree Edges:
+  AAPL - MSFT : Weight=0.1751
+  AAPL - MA : Weight=0.2504
+  AAPL - BRK-B : Weight=0.3105
+  AMZN - MSFT : Weight=0.2588
+  AVGO - NVDA : Weight=0.1716
+  BRK-B - JPM : Weight=0.2924
+  BRK-B - UNH : Weight=0.5086
+  BRK-B - CVX : Weight=0.5290
+  GOOGL - MSFT : Weight=0.1497
+  GOOGL - META : Weight=0.3200
+  HD - MSFT : Weight=0.3769
+  JNJ - MRK : Weight=0.3556
+  JNJ - LLY : Weight=0.4002
+  JNJ - PG : Weight=0.4111
+  LLY - UNH : Weight=0.4404
+  MA - V : Weight=0.0747
+  MSFT - NVDA : Weight=0.2121
+  NVDA - TSLA : Weight=0.3198
+  PG - WMT : Weight=0.5821
+
+Top 5 Most Central Companies (Betweenness Centrality):
+  AAPL: 0.6199
+  BRK-B: 0.5906
+  MSFT: 0.5906
+  UNH: 0.4094
+  LLY: 0.3509
+
+--- YEAR 2023 ---
+Minimum Spanning Tree Edges:
+  AAPL - MSFT : Weight=0.4520
+  AAPL - MA : Weight=0.5022
+  AAPL - TSLA : Weight=0.5557
+  AMZN - GOOGL : Weight=0.3991
+  AMZN - MSFT : Weight=0.4241
+  AVGO - NVDA : Weight=0.4686
+  BRK-B - JPM : Weight=0.3733
+  BRK-B - MA : Weight=0.4367
+  BRK-B - HD : Weight=0.5326
+  BRK-B - JNJ : Weight=0.6277
+  BRK-B - PG : Weight=0.6396
+  CVX - JPM : Weight=0.5622
+  GOOGL - META : Weight=0.3917
+  JNJ - MRK : Weight=0.5367
+  LLY - MRK : Weight=0.6596
+  MA - V : Weight=0.1828
+  MRK - UNH : Weight=0.5992
+  MSFT - NVDA : Weight=0.4626
+  PG - WMT : Weight=0.6328
+
+Top 5 Most Central Companies (Betweenness Centrality):
+  BRK-B: 0.6901
+  MA: 0.5731
+  AAPL: 0.5263
+  MSFT: 0.4444
+  JNJ: 0.2807
+
