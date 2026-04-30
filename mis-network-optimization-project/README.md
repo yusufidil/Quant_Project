@@ -35,16 +35,40 @@ The project is implemented entirely in Python.
 * **Visualization:** `matplotlib.pyplot` visualizes the two MSTs side-by-side, with node sizes dynamically scaled based on their Centrality scores.
 
 # 8. Results
-The MST successfully distills the 190 complex market connections down to the 19 most critical structural links for each year.
-* **Temporal Evolution & Hubs:** The analysis reveals how the most central companies shift between 2022 and 2023. The exact edges, weights, and top 5 most central companies for each year are documented in `results/solution_output.txt`.
-* A visual representation directly comparing the 2022 MST against the 2023 MST—where larger nodes indicate higher systemic centrality—can be found in `results/network_visualization.png`.
+
+## Full vs MST Comparison & Metrics Summary
+The analysis distills the complex market connections from a fully connected graph down to the critical structural links (MST).
+
+**2022 Summary:**
+- **Full Graph:** 190 Edges | Total Weight: 106.26 | Avg Weight: 0.56
+- **MST:** 19 Edges | Total Weight: 6.14 | Avg Weight: 0.32
+- **Reduction:** 90.00% fewer edges
+
+**2023 Summary:**
+- **Full Graph:** 190 Edges | Total Weight: 145.25 | Avg Weight: 0.76
+- **MST:** 19 Edges | Total Weight: 9.44 | Avg Weight: 0.50
+- **Reduction:** 90.00% fewer edges
+
+These metrics clearly demonstrate the efficiency of using an MST to filter out less significant correlations while retaining the most dominant market pathways. Detailed outputs can be found in `results/metrics.txt`, `results/centrality.txt`, and `results/year_comparison.txt`.
 
 # 9. Managerial Interpretation
-* **Hangi şirketler birlikte hareket ediyor (Market Structure):** The MST clearly groups companies into identifiable clusters. Companies with high Betweenness Centrality represent the "glue" holding different sectors of the market together.
-* **Risk nasıl minimize edilir (Portfolio Diversification):** Portfolio managers must pay special attention to high-centrality stocks. If a "hub" stock suffers a severe shock, the impact is likely to propagate quickly through the portfolio. To build a resilient portfolio, a manager should select assets that are structurally distant within the MST and avoid over-allocating to central hubs.
-* **Zaman Boyutu (Regime Shifts):** The comparison between 2022 and 2023 shows that market structures are dynamic. A diversification strategy that worked in a Bear market may need recalibration in a Bull market as the central hubs shift.
 
-# 10. How to Run the Code
+1. The MST significantly reduces network complexity by eliminating redundant connections (a reduction of 90.0% in edges). This isolates the fundamental structure of the market.
+2. The total weight of the MST is substantially lower than the full graph (e.g. 9.44 vs 145.25 in 2023), indicating an extraction of the most highly correlated (lowest risk/distance) paths.
+3. In 2022, MSFT emerged as one of the most central nodes, indicating it acted as a major hub and strong structural influencer across the market during that period.
+4. By 2023, the top nodes shifted to include BRK-B, AAPL, MA, pointing toward a change in the central forces driving the market correlation structure.
+5. Overall, this temporal shift demonstrates evolving market dynamics, showing that portfolio managers must adapt their diversification strategies as new central players emerge.
+
+# 10. Visualization
+
+Visual representations comparing the Full Network and the Minimum Spanning Tree for both years can be found in the results directory:
+
+- **Full Network:** `results/full_network.png`
+- **MST Network:** `results/mst_network.png`
+
+*(Nodes in the MST are dynamically scaled based on their Centrality scores to highlight systemic hubs.)*
+
+# 11. How to Run the Code
 1. Ensure you have Python 3 installed.
 2. Install the required dependencies:
    ```bash
@@ -56,5 +80,5 @@ The MST successfully distills the 190 complex market connections down to the 19 
    ```
    *The script will automatically download the required data, generate the CSVs, calculate the MST and Centrality scores, and create the visualizations.*
 
-# 11. References
+# 12. References
 Detailed references for the libraries and methodology used can be found in `references/references.md`.

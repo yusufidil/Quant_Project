@@ -1,0 +1,6 @@
+2022 Top Nodes: MSFT, BRK-B, AAPL
+2023 Top Nodes: BRK-B, AAPL, MA
+
+Change Analysis:
+New central nodes in 2023: MA
+Nodes that lost central position in 2023: MSFT

@@ -1,0 +1,22 @@
+--- YEAR 2022 ---
+Full Graph:
+Edges: 190
+Total Weight: 106.2591
+Average Weight: 0.5593
+MST:
+Edges: 19
+Total Weight: 6.1390
+Average Weight: 0.3231
+Edge Reduction: 90.00%
+
+--- YEAR 2023 ---
+Full Graph:
+Edges: 190
+Total Weight: 145.2497
+Average Weight: 0.7645
+MST:
+Edges: 19
+Total Weight: 9.4392
+Average Weight: 0.4968
+Edge Reduction: 90.00%
+

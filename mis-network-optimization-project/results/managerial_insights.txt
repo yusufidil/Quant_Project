@@ -1,0 +1,6 @@
+Managerial Insights:
+1. The MST significantly reduces network complexity by eliminating redundant connections (a reduction of 90.0% in edges). This isolates the fundamental structure of the market.
+2. The total weight of the MST is substantially lower than the full graph (9.44 vs 145.25), indicating an extraction of the most highly correlated (lowest risk/distance) paths.
+3. In 2022, MSFT emerged as one of the most central nodes, indicating it acted as a major hub and strong structural influencer across the market during that period.
+4. By 2023, the top nodes shifted to include BRK-B, AAPL, MA, pointing toward a change in the central forces driving the market correlation structure.
+5. Overall, this temporal shift demonstrates evolving market dynamics, showing that portfolio managers must adapt their diversification strategies as new central players emerge.
